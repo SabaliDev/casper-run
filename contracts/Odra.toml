@@ -1,0 +1,14 @@
+[[contracts]]
+fqn = "counter::Counter"
+
+[[contracts]]
+fqn = "staking::Staking"
+
+[[contracts]]
+fqn = "nft::SimpleNFT"
+
+[[contracts]]
+fqn = "dex::ConstantProductDEX"
+
+[[contracts]]
+fqn = "prediction::PredictionMarket"
